@@ -20,8 +20,8 @@ sideIcon3Text: ""
 title1: Proactive welfare delivery powered by a family-level citizen registry in
   Uttar Pradesh
 title2: ""
-title3: Explore how Family ID helped the families of Surbhi, Reshma, and
-  Haridwari enabled easier welfare access to government schemes
+title3: Explore how Family ID enabled the families of Surbhi, Reshma, and
+  Haridwari to get easier access to government welfare schemes
 impactVideoLink: https://www.youtube.com/embed/kLazY71yfQw?si=GCxRo3xBe8-zYl71%22
 title4: "Despite more than 180 Direct Benefit Transfer schemes available to
   support vulnerable families, many of them remained excluded as siloed
