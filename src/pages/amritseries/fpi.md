@@ -87,7 +87,7 @@ testimonialAuthor: ""
 testimonialAuthorDesignation: ""
 footersubText1: "**T﻿his work has been done under [Family Empowerment Management
   System](https://samagragovernance.in/project/fbms/) program with the support
-  of Government of Andhra Pradesh and Gates Foundation**"
+  of Government of Andhra Pradesh and Gates Foundation.**"
 footerText1: Partner with us today!
 footerText2: "Write to us at: outreach@samagragovernance.in"
 successStoriesTitle: View more <i>Success Stories of Impact</i>
