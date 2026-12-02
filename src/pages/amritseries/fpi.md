@@ -7,7 +7,7 @@ date: 2026-12-02T12:49:53.657Z
 sectionSequence: 1 2 3 4 5 6
 featuredimage: /img/screenshot-2026-12-02-105718.png
 buttonText: Learn More
-title: fpi
+title: familyprosperityindex
 fontColor: "#294194"
 bannerImage: /img/header-video-1.mp4
 showSideNavbar: false
