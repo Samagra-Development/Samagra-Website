@@ -102,7 +102,7 @@ testimonialAuthorDesignation: ""
 footersubText1: "**T﻿his work has been done under**
   [](https://samagragovernance.in/project/saksham-employment/)** [Family
   ID](https://samagragovernance.in/project/family-id/) program with the support
-  of Government of Uttar Pradesh and Gates Foundation**"
+  of Government of Uttar Pradesh and Gates Foundation.**"
 footerText1: Partner with us today!
 footerText2: "Write to us at: outreach@samagragovernance.in"
 successStoriesTitle: View more <i>Success Stories of Impact</i>
