@@ -47,25 +47,29 @@ title7: By linking life events with eligibility data in Citizen 360, Andhra
   Pradesh’s Cradle-to-Grave approach enables the government to proactively
   identify eligible citizens at specific life events and enrol them in welfare
   schemes with their consent.
-impactNumber1: 0
-impactNumber1Decimal: 0
-impactNumber1Text: ""
-impactNumber1Title: ""
-showPlus1: false
-impactNumber2: 0
-impactNumber2Decimal: 0
-impactNumber2Text: ""
-impactNumber2Title: ""
-showPlus2: false
-impactNumber3: 0
+icon1: /img/parental-control.png
+impactNumber1: 1.7
+impactNumber1Decimal: 1
+impactNumber1Text: Cr
+impactNumber1Title: Families comprising 5.4 Cr citizens covered
+showPlus1: true
+icon2: /img/user.png
+impactNumber2: 1.25
+impactNumber2Decimal: 2
+impactNumber2Text: L
+impactNumber2Title: Frontline workers covered through the system
+showPlus2: true
+icon3: /img/exam-1-.png
+impactNumber3: 60
 impactNumber3Decimal: 0
-impactNumber3Text: ""
-impactNumber3Title: ""
+impactNumber3Text: "%"
+impactNumber3Title: Total automatic enrollments across 10 schemes
 showPlus3: false
-impactNumber4: 0
+icon4: /img/human-resources.png
+impactNumber4: 80
 impactNumber4Decimal: 0
-impactNumber4Text: ""
-impactNumber4Title: ""
+impactNumber4Text: "%"
+impactNumber4Title: of FLW report feeling empowered
 showPlus4: false
 impactNumber5: 0
 impactNumber5Decimal: 0
