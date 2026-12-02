@@ -29,6 +29,11 @@ whyImportantSection:
         information, because an organisation of BMC’s scale can only act early
         on what it can see
       image: /img/magnifying-glass-9-svgrepo-com.svg
+  infoCard:
+    title: Mumbai is home to 1.3 Cr+ citizens, making it one of the most densely
+      populated cities in the world
+    description: BMC is also asia's richest municipal corporation, governing an
+      annual budget of ₹81,000 Cr+.
 programHighlightsSection:
   isVisible: false
 impactSection:
