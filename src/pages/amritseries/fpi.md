@@ -91,5 +91,5 @@ footersubText1: "**T﻿his work has been done under [Family Empowerment Manageme
 footerText1: Partner with us today!
 footerText2: "Write to us at: outreach@samagragovernance.in"
 successStoriesTitle: View more <i>Success Stories of Impact</i>
-showSuccessStories: familyid,go-sugam,ksk
+showSuccessStories: familyid,nlapp,ksk
 ---
