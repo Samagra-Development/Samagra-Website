@@ -3,7 +3,7 @@ templateKey: case-study
 formType: This is new case study form
 show: false
 projectId: Family Prosperity Index
-date: 2026-12-02T12:49:53.657Z
+date: 2026-12-02T16:19:25.897Z
 sectionSequence: 1 2 3 4 5 6
 featuredimage: /img/screenshot-2026-12-02-105718.png
 buttonText: Learn More
