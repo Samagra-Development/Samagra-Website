@@ -39,7 +39,7 @@ title6: "Department Officials struggled to identify and reach citizens due to
   insufficient data, time intensive processes and siloed departmental
   operations. "
 infographic2:
-  - img: /img/frontline-worker.png
+  - img: /img/frontline-worker-1-.png
   - img: /img/slide1.png
   - img: /img/slide2.png
   - img: /img/slide3.png
