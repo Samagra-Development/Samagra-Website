@@ -49,7 +49,7 @@ impactNumber2Title: Of families In Andhra Pradesh assigned FPI scores
 showPlus2: false
 icon3: /img/checked.png
 impactNumber3: 85
-impactNumber3Decimal: ""
+impactNumber3Decimal: 0
 impactNumber3Text: "%"
 impactNumber3Title: Confidence on the FPI scores generated for the families
 showPlus3: true
