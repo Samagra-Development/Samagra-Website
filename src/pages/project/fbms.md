@@ -1,6 +1,6 @@
 ---
 templateKey: project-post
-title: "Family Empowerment Management "
+title: Family Empowerment Mission
 domainNew: Recent Programs
 id: FBMS
 heroSection:
