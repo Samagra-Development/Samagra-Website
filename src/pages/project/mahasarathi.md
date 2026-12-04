@@ -29,6 +29,7 @@ whyImportantSection:
       image: /img/questions.png
     - title: Without a consolidated view of target citizens, departments struggle to
         plan and deliver schemes that meet their needs
+      image: /img/identification.png
   backgroundImage: /img/indian-office-queue-in-natural-color.png
 programHighlightsSection:
   isVisible: true
