@@ -32,13 +32,21 @@ whyImportantSection:
       image: /img/identification.png
   backgroundImage: /img/indian-office-queue-in-natural-color.png
 programHighlightsSection:
-  isVisible: true
+  isVisible: false
 impactSection:
-  isVisible: true
+  isVisible: false
   stats:
     isVisible: true
   testimonials:
     isVisible: true
 partnersSection:
   isVisible: true
+  partners:
+    - description: The team is working with the Electronics Information Technology and
+        Artificial Intelligence Department, Government of Maharashtra.
+      image: /img/seal_of_maharashtra.png
+    - description: "Children's Investment Fund Foundation is the funding partner. "
+      image: /img/images-10-.png
+    - description: "MahaIT is the implementation partner. "
+      image: /img/maharashtra_it_corporation_limited_cover-photoroom.png
 ---
