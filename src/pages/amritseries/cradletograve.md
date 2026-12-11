@@ -28,7 +28,7 @@ title4: "Despite more than 30 welfare schemes in Andhra Pradesh, many eligible
   families missed out because they were unaware of available benefits, had
   limited visibility into their application status, and relied on frontline
   workers who were already overburdened. "
-motionGraphic1: /img/whatsapp-video-2026-12-11-at-15.13.39.mp4
+motionGraphic1: /img/whatsapp-video-2026-12-11-at-17.02.21.mp4
 title5: Citizens faced barriers accessing welfare benefits due to a lack of
   awareness and complex application process.
 infographic1:
@@ -44,7 +44,7 @@ infographic2:
   - img: /img/slide1.png
   - img: /img/slide2.png
   - img: /img/slide3.png
-motionGraphic2: /img/whatsapp-video-2026-12-11-at-15.13.40.mp4
+motionGraphic2: /img/whatsapp-video-2026-12-11-at-17.02.20.mp4
 title7: By linking life events with eligibility data in Citizen 360, Andhra
   Pradesh’s Cradle-to-Grave approach enables the government to proactively
   identify eligible citizens at specific life events and enrol them in welfare
