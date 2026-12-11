@@ -44,6 +44,7 @@ infographic2:
   - img: /img/slide1.png
   - img: /img/slide2.png
   - img: /img/slide3.png
+motionGraphic2: /img/whatsapp-video-2026-12-11-at-15.13.40.mp4
 title7: By linking life events with eligibility data in Citizen 360, Andhra
   Pradesh’s Cradle-to-Grave approach enables the government to proactively
   identify eligible citizens at specific life events and enrol them in welfare
