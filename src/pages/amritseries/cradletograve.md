@@ -28,6 +28,7 @@ title4: "Despite more than 30 welfare schemes in Andhra Pradesh, many eligible
   families missed out because they were unaware of available benefits, had
   limited visibility into their application status, and relied on frontline
   workers who were already overburdened. "
+motionGraphic1: /img/whatsapp-video-2026-12-11-at-15.13.39.mp4
 title5: Citizens faced barriers accessing welfare benefits due to a lack of
   awareness and complex application process.
 infographic1:
