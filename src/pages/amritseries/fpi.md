@@ -9,7 +9,7 @@ featuredimage: /img/screenshot-2026-12-02-105718.png
 buttonText: Learn More
 title: fpi
 fontColor: "#294194"
-bannerImage: /img/header-video-1.mp4
+bannerImage: /img/header-video-3.mp4
 showSideNavbar: false
 showsideIcon1: false
 sideIcon1Text: ""
@@ -25,6 +25,7 @@ impactVideoLink: https://www.youtube.com/embed/kLazY71yfQw?si=GCxRo3xBe8-zYl71%2
 title4: "Andhra Pradesh relied on costly, periodic surveys that offered limited
   detail on individual families and local areas, making it difficult to identify
   families in need and track their economic progress over time. "
+motionGraphic1: /img/whatsapp-video-2026-12-13-at-17.31.49.mp4
 title5: ""
 infographic1:
   - img: /img/govt.png
@@ -32,6 +33,7 @@ infographic1:
   - img: /img/slide5.png
   - img: /img/slide6.png
 title6: ""
+motionGraphic2: /img/whatsapp-video-2026-12-13-at-17.31.41.mp4
 title7: Andhra Pradesh’s Family Prosperity Index uses government records to
   score family prosperity monthly, track progress towards zero poverty and
   target welfare support.
