@@ -50,33 +50,34 @@ title7: By linking life events with eligibility data in Citizen 360, Andhra
   identify eligible citizens at specific life events and enrol them in welfare
   schemes with their consent.
 icon1: /img/parental-control.png
-impactNumber1: 1.7
-impactNumber1Decimal: 1
-impactNumber1Text: Cr
-impactNumber1Title: Families comprising 5.4 Cr citizens covered
+impactNumber1: 4.75
+impactNumber1Decimal: 2
+impactNumber1Text: L
+impactNumber1Title: Families included in schemes through one time enrollment
 showPlus1: true
-icon2: /img/user.png
-impactNumber2: 1.25
-impactNumber2Decimal: 2
-impactNumber2Text: L
-impactNumber2Title: Frontline workers covered through the system
+icon2: /img/royal-blue-palm-beneath-rupee-coin-photoroom.png
+impactNumber2: 261
+impactNumber2Decimal: 0
+impactNumber2Text: Cr
+impactNumber2Title: Financial benefits (₹)  delivered via one time enrollment
 showPlus2: true
 icon3: /img/exam-1-.png
-impactNumber3: 60
+impactNumber3: 28
 impactNumber3Decimal: 0
-impactNumber3Text: "%"
-impactNumber3Title: Total automatic enrollments across 10 schemes
-showPlus3: false
-icon4: /img/human-resources.png
-impactNumber4: 80
+impactNumber3Text: L
+impactNumber3Title: Annual auto enrollments (est.) across 10 govt. schemes
+showPlus3: true
+icon4: /img/blue-rupee-money-bag-icon.png
+impactNumber4: 3329
 impactNumber4Decimal: 0
-impactNumber4Text: "%"
-impactNumber4Title: of FLW report feeling empowered
-showPlus4: false
-impactNumber5: 0
+impactNumber4Text: Cr
+impactNumber4Title: Estimated annual financial (₹) benefits delivered
+showPlus4: true
+icon5: /img/human-resources.png
+impactNumber5: 97
 impactNumber5Decimal: 0
-impactNumber5Text: ""
-impactNumber5Title: ""
+impactNumber5Text: "%"
+impactNumber5Title: Frontline workers feel empowered
 showPlus5: false
 infographicGoogleDriveLink: ""
 downloadInfographicBtn: ""
