@@ -38,8 +38,8 @@ title7: Andhra Pradesh’s Family Prosperity Index uses government records to
   score family prosperity monthly, track progress towards zero poverty and
   target welfare support.
 icon1: /img/user.png
-impactNumber1: 4
-impactNumber1Decimal: 0
+impactNumber1: 4.98
+impactNumber1Decimal: 2
 impactNumber1Text: Cr
 impactNumber1Title: Citizens from  1.51 Cr families assigned score via FPI
 showPlus1: true
