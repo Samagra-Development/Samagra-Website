@@ -39,7 +39,7 @@ programHighlightsSection:
   highlights:
     - title: Monthly Public Health Dashboard
       description: Tracks KPIs across 10 programs in all 36 states and UTs to guide
-        national, state and district reviews.
+        national, state and district reviews
       image: /img/sp.jpeg
     - description: The State Public Health Observer Team (SPOT) brings together 148
         officers from NCDC, Jhpiego and medical colleges for structured district
@@ -48,7 +48,7 @@ programHighlightsSection:
       image: /img/csc.jpeg
     - title: One Trained Field Epidemiologist per District
       description: Redesigned with WHO and the World Bank, the Field Epidemiology
-        Training Programme has scaled to 248 mentees toward this goal.
+        Training Programme (FETP) has scaled to 248 mentees toward this goal
       image: /img/whatsapp-image-2026-12-10-at-16.11.07.jpeg
     - title: 7-1-7 Outbreak Tracking
       description: Detect–Notify–Respond training equips state and district officers
@@ -59,8 +59,15 @@ impactSection:
   isVisible: true
   stats:
     isVisible: true
+    items:
+      - value: "250"
+        label: trainings annually under FETP, up from ~20.
+      - {}
+      - {}
+      - {}
   testimonials:
     isVisible: true
+  title: Impact
 partnersSection:
   isVisible: true
 ---
