@@ -35,6 +35,26 @@ whyImportantSection:
       image: /img/hospital.png
 programHighlightsSection:
   isVisible: true
+  title: Program Highlights
+  highlights:
+    - title: Monthly Public Health Dashboard
+      description: Tracks KPIs across 10 programs in all 36 states and UTs to guide
+        national, state and district reviews.
+      image: /img/sp.jpeg
+    - description: The State Public Health Observer Team (SPOT) brings together 148
+        officers from NCDC, Jhpiego and medical colleges for structured district
+        visits
+      title: District Supportive Supervision
+      image: /img/csc.jpeg
+    - title: One Trained Field Epidemiologist per District
+      description: Redesigned with WHO and the World Bank, the Field Epidemiology
+        Training Programme has scaled to 248 mentees toward this goal.
+      image: /img/whatsapp-image-2026-12-10-at-16.11.07.jpeg
+    - title: 7-1-7 Outbreak Tracking
+      description: Detect–Notify–Respond training equips state and district officers
+        to track detection, notification and response timelines for every
+        outbreak.
+      image: /img/downtoearth_2025-06-24_l0oix1wy_ncd-rural.avif
 impactSection:
   isVisible: true
   stats:
