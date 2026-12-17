@@ -60,14 +60,32 @@ impactSection:
   stats:
     isVisible: true
     items:
-      - value: "250"
+      - value: ~250
         label: trainings annually under FETP, up from ~20.
-      - {}
-      - {}
-      - {}
+        image: /img/teaching.png
+      - value: "640"
+        label: of 795 districts planned for SPOT visits in Oct–Dec 2026, as annual
+          coverage expands nationwide.
+        image: /img/surveyor.png
+      - value: "36"
+        label: officers from 11 states trained in DNR at NCDC workshops
+        image: /img/seminar.png
+      - value: "247"
+        label: I-FETP officers received DNR orientation, and outbreak baselines are now
+          being established
+        image: /img/first-aid-kit.png
+      - value: ~70%
+        label: completion of PM-ABHIM surveillance infrastructure, up from ~35%
+        image: /img/hospital-building.png
   testimonials:
     isVisible: true
   title: Impact
 partnersSection:
   isVisible: true
+  partners:
+    - description: The team is working with Public Health Division, Ministry of Health
+        and Family Welfare, Govt. of India
+      image: /img/ministry_of_health_india.svg
+    - description: The team is working with National Centre for Disease Control (NCDC)
+      image: /img/images-2-1-photoroom.png
 ---
