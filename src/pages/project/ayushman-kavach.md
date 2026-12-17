@@ -11,7 +11,7 @@ heroSection:
   categories:
     - Health
     - India
-  backgroundImage: /img/8.jpg
+  backgroundImage: /img/6-1-.jpg
 whyImportantSection:
   isVisible: true
   title: Why is it important?
@@ -55,6 +55,7 @@ programHighlightsSection:
         to track detection, notification and response timelines for every
         outbreak.
       image: /img/downtoearth_2025-06-24_l0oix1wy_ncd-rural.avif
+  backgroundImage: /img/images-65-.jpg
 impactSection:
   isVisible: true
   stats:
@@ -80,6 +81,7 @@ impactSection:
   testimonials:
     isVisible: true
   title: Impact
+  backgroundImage: /img/whatsapp-image-2026-12-10-at-16.11.06.jpeg
 partnersSection:
   isVisible: true
   partners:
