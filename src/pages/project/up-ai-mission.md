@@ -36,13 +36,20 @@ whyImportantSection:
       image: /img/youth.png
   backgroundImage: /img/yogi-adityanath-150732791-16x9_0.webp
 programHighlightsSection:
-  isVisible: true
+  isVisible: false
 impactSection:
-  isVisible: true
+  isVisible: false
   stats:
-    isVisible: true
+    isVisible: false
   testimonials:
-    isVisible: true
+    isVisible: false
 partnersSection:
   isVisible: true
+  title: Our Partners
+  partners:
+    - description: The team is working with the Department of IT & Electronics,
+        Government of Uttar Pradesh
+      image: /img/seal_of_uttar_pradesh.svg.webp
+    - description: Gates Foundation is the funding partner
+      image: /img/gates_foundation_logo.svg.png
 ---
