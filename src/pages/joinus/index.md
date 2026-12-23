@@ -7,10 +7,12 @@ infoText2: 'Refer to the Job Description: <a target={"_blank"}
   > Associate/Sr Associate/Consultant </a>  | <a target={"_blank"}
   href="https://drive.google.com/file/d/1o6ScmX9wT8RnQqC7MR0m8p27t1QO6AAC/view?usp=sharing"
   > Emerging Leader </a> '
-formAcceptance: <p> Applications are now closed.</p>Round 1 results have been
-  released (updated on 14th Oct).<p> <p> Interviews of applicants from Delhi-NCR
-  will be held in-person at our <a target={"_blank"}
-  href="https://maps.app.goo.gl/n28gjSE9MrHthcaJ7" > Delhi office.</a> <p>
+formAcceptance: <p> Register <a target={"_blank"}
+  href="https://us06web.zoom.us/meeting/register/pHPnOVVFRmeszqX5poyJmQ" >Here
+  </a> for the Samagra Recruitment Talk scheduled on 4th Jan, 7:30 PM. <p>
+  Interviews of applicants from Delhi-NCR will be held in-person at our <a
+  target={"_blank"} href="https://maps.app.goo.gl/n28gjSE9MrHthcaJ7" > Delhi
+  office.</a> <p>
 showForm: false
 verticalImage: /img/whatsapp-image-2026-11-27-at-11.55.27.jpeg
 horizontalImage: /img/whatsapp-image-2026-11-27-at-11.55.27.jpeg
