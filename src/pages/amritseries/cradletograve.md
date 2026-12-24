@@ -1,7 +1,7 @@
 ---
 templateKey: case-study
 formType: This is new case study form
-show: false
+show: true
 projectId: Proactive Welfare Delivery From 'Cradle To Grave'
 date: 2026-12-02T16:19:06.068Z
 sectionSequence: 1 2 3 4 5 6
