@@ -79,8 +79,8 @@ impactNumber5Decimal: 0
 impactNumber5Text: "%"
 impactNumber5Title: Frontline workers feel empowered
 showPlus5: false
-infographicGoogleDriveLink: ""
-downloadInfographicBtn: ""
+infographicGoogleDriveLink: https://drive.google.com/file/d/10WomwXnUTNPdZ2YBzQgBnHviPElRW6ux/view?usp=drive_link
+downloadInfographicBtn: Download Infographic
 infographicGoogleDriveLink2: ""
 downloadInfographicBtn2: ""
 title8: ""
