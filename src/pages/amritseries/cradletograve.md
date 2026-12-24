@@ -84,10 +84,13 @@ downloadInfographicBtn: Download Infographic
 infographicGoogleDriveLink2: ""
 downloadInfographicBtn2: ""
 title8: ""
-showBlog: false
-blogTitle: ""
-blogDescription: ""
-blogLink: ""
+showBlog: true
+blogTitle: Blog
+blogDescription: Explore how Andhra Pradesh is transforming welfare delivery
+  through its Cradle to Grave approach, leveraging citizen data and life events
+  to proactively enrol eligible citizens in welfare schemes without requiring
+  them to apply.
+blogLink: https://samagragovernance.in/blog/2026-12-24-amrit-series-16-cradle-to-grave-welfare-that-reaches-citizens-before-they-ask/
 showOpEd: false
 opEdTitle: ""
 opEdAuthorDate: ""
@@ -97,6 +100,7 @@ showWebinar: false
 webinarTitle: ""
 webinarDescription: ""
 webinarLink: ""
+blogSectionImage: /img/screenshot-2026-12-09-175209.png
 showTestimonial: false
 testimonialText: ""
 testimonialAuthor: ""
