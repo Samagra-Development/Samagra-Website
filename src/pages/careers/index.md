@@ -24,7 +24,7 @@ mainContent2:
     and return to Samagra post its completion.
 apply:
   applyLink: /joinus
-  show: false
+  show: true
 philosophy:
   title: People Philosophy
   sectionFour:
