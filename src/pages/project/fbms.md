@@ -3,6 +3,7 @@ templateKey: project-post
 title: Family Empowerment Mission
 domainNew: Recent Programs
 id: FEM
+projectLogoWithState: /img/fem-andhra-pradesh-logo.png
 heroSection:
   title: Family Empowerment Mission
   subtitle: ""
