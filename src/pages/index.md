@@ -51,7 +51,7 @@ ourWork:
 ourWorkCard:
   - projectName:
       - project: krushi-samruddhi
-        learnButtonText: Learn More (KONNECT)
+        learnButtonText: Learn More(Krushi Samruddhi)
       - project: maha-agri
         learnButtonText: Learn More (Maha Agri)
     titleLines:
@@ -62,7 +62,7 @@ ourWorkCard:
       Maharashtra.
     image: /img/agriculture.png
     workLogo:
-      - logo: /img/ko-3x.png
+      - logo: /img/krushi-samruddhi-1-.png
       - logo: /img/gom-3x.png
     backgroundMap: /img/pngtree-technological-white-background-with-abstract-blue-and-gray-dots-vector-png-image_25257776.png
     description2: Increasing farmer welfare via targeted interventions in Odisha and
