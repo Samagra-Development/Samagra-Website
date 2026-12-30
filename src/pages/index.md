@@ -80,7 +80,7 @@ ourWorkCard:
     image: /img/service-delivery.png
     workLogo:
       - logo: /img/family-id-3x.png
-      - logo: /img/fbms-3x.png
+      - logo: /img/fem-andhra-pradesh-logo.png
     backgroundMap: /img/pngtree-technological-white-background-with-abstract-blue-and-gray-dots-vector-png-image_25257776.png
     description2: Transforming scheme and service delivery for crores of citizens in
       Uttar Pradesh and Andhra Pradesh
