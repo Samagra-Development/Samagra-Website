@@ -51,9 +51,9 @@ ourWork:
 ourWorkCard:
   - projectName:
       - project: krushi-samruddhi
-        learnButtonText: Learn More(Krushi Samruddhi)
+        learnButtonText: Read More (Krushi Samruddhi)
       - project: maha-agri
-        learnButtonText: Learn More (Maha Agri)
+        learnButtonText: Read More (Maha Agri)
     titleLines:
       - text: Transforming
       - text: Agriculture
