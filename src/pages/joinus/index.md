@@ -34,9 +34,7 @@ postSubInfo:
   line2link: https://www.youtube.com/watch?v=Y-iHVVfSHRg&t=325s
   line3link: https://samagragovernance.in/amritseries
   line4link: https://drive.google.com/file/d/1hZT30cY45bStl9DzgjQTyEmGr2kCNnWg/view
-  youtubeLink: "
-    https://www.youtube.com/embed/videoseries?list=PLqeXOsUG-6BtvH-0GgwRGX9Z2uO\
-    89l-nB"
+  youtubeLink: https://www.youtube.com/embed/zgGUwFbZCRg?si=ixhUVvm6d7RQAQKt
   videoTitle: Learn more about Samagra
   show: true
 formsElements:
